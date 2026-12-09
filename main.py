@@ -77,3 +77,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Revised: entry re-verified deterministic after first write — output unchanged.
